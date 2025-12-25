@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "phys_mem_int.h": "c",
+        "page_claiming.h": "c",
+        "phys_mem.h": "c"
+    }
+}
